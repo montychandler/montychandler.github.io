@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MC Valuations | Financial Modelling Portfolio</title>
+  <meta name="description" content="A portfolio of company valuations and financial models, with presentations and models to download.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/logo-dark-bg.png" alt="MC Valuations"></a>
+      <nav><a href="#portfolio">Portfolio</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Financial modelling portfolio</h1>
+      <p>Company valuations built from the ground up. Click a company to read the overview and download the presentation and model.</p>
+    </div>
+  </section>
+
+  <main class="wrap" id="portfolio">
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
+
+  <section class="about wrap" id="about">
+    <h2>About</h2>
+    <p>Each project includes a full financial model in Excel and a presentation summarising the investment view. Models are for educational and illustrative purposes only and are not investment advice.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">&copy; <span id="year"></span> MC Valuations</div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+  <script>renderGrid();</script>
+</body>
+</html>

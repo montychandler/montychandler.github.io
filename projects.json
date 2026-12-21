@@ -1,0 +1,32 @@
+[
+  {
+    "id": "wallix",
+    "company": "WALLIX Group",
+    "ticker": "ALLIX (Euronext Growth Paris)",
+    "tagline": "French identity and access security software, fairly valued at around €25.5 per share.",
+    "logo": "projects/wallix/logo.png",
+    "sector": "Cybersecurity software",
+    "date": "2026-12",
+    "status": "Complete",
+    "summary": "WALLIX is a French software publisher specialising in identity and access security for IT and industrial (OT) environments. It reached EBITDA profitability in FY25 after two loss-making years, growing revenue 19.2% to €40.6m. Customers pay up front, so net working capital is about -42% of revenue and growth releases cash. In the base case, revenue growth eases from 20% to 12% and the EBITDA margin rises to 27% by FY30. Valued with a DCF, trading comparables and precedent transactions, the €25.30 share price sits inside all three ranges, so the shares look fairly valued on these assumptions.",
+    "highlights": [
+      "FY25 revenue of €40.6m (+19.2%) and EBITDA margin of 13.0%, up from -14.0% in FY23",
+      "DCF value of €22.48 per share at a 9.8% WACC and 2.5% terminal growth",
+      "Average implied value of €25.51 per share against a €25.30 share price",
+      "Precedents high end of €38.61 shows the potential value to a strategic buyer"
+    ],
+    "valuation": {
+      "currency": "€",
+      "rows": [
+        { "method": "DCF", "low": 19.53, "mid": 22.48, "high": 26.39 },
+        { "method": "Trading comps", "low": 18.23, "mid": 26.82, "high": 30.43 },
+        { "method": "Precedent transactions", "low": 25.16, "mid": 27.23, "high": 38.61 }
+      ],
+      "price": 25.30,
+      "note": "Share price as at 14/12/2026."
+    },
+    "methods": ["DCF", "Trading comps", "Precedent transactions"],
+    "presentation": "projects/wallix/Wallix - Independent Illustrative Valuation.pptx",
+    "model": "projects/wallix/Wallix - Illustrative Financial Model.xlsx"
+  }
+]
