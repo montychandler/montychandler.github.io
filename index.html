@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MC Valuations | Financial Modelling Portfolio</title>
-  <meta name="description" content="A portfolio of company valuations and financial models, with presentations and models to download.">
+  <meta name="description" content="A portfolio of company valuations and financial models, with presentations and models you can view and download.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/style.css">
@@ -13,14 +13,14 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="assets/logo-dark-bg.png" alt="MC Valuations"></a>
-      <nav><a href="#portfolio">Portfolio</a><a href="#about">About</a></nav>
+      <nav><a class="nav-text hide-sm" href="#portfolio">Portfolio</a><a class="nav-text" href="#about">About</a><a class="nav-icon" href="https://www.linkedin.com/in/montychandler" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a class="nav-icon" href="mailto:mchandler.contact@gmail.com" aria-label="Email Monty" title="mchandler.contact@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg></a></nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="wrap">
       <h1>Financial modelling portfolio</h1>
-      <p>Company valuations built from the ground up. Click a company to read the overview and download the presentation and model.</p>
+      <p>Company valuations built from the ground up. Click a company to read the overview and click through the presentation and the financial model.</p>
     </div>
   </section>
 
@@ -28,13 +28,25 @@
     <div class="grid" id="grid" aria-live="polite"></div>
   </main>
 
-  <section class="about wrap" id="about">
-    <h2>About</h2>
-    <p>Each project includes a full financial model in Excel and a presentation summarising the investment view. Models are for educational and illustrative purposes only and are not investment advice.</p>
+  <section class="about" id="about">
+    <div class="wrap about-inner">
+      <div class="about-text">
+        <p class="eyebrow">Why MC Valuations</p>
+        <h2>About me</h2>
+        <p>I&rsquo;m Monty Chandler, an Economics graduate and keen marathon runner.</p>
+        <p>The biggest lesson marathon training has taught me is that results come from discipline, routine and structure across a whole training block, not from short bursts of effort. I&rsquo;m applying the same approach to building my financial modelling skills.</p>
+        <p>MC Valuations is where I show the results of that long-term, structured work. Each project is a full company valuation, with the financial model and the presentation that goes with it.</p>
+        <div class="about-links">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/montychandler" target="_blank" rel="noopener"><span class="btn-label">Connect on LinkedIn</span></a>
+          <a class="btn" href="mailto:mchandler.contact@gmail.com"><span class="btn-label">mchandler.contact@gmail.com</span></a>
+        </div>
+        <p class="disclaimer">Models and presentations are for educational and illustrative purposes only and are not investment advice.</p>
+      </div>
+    </div>
   </section>
 
   <footer class="site-footer">
-    <div class="wrap">&copy; <span id="year"></span> MC Valuations</div>
+    <div class="wrap footer-row"><span>&copy; <span id="year"></span> MC Valuations</span><span class="footer-links"><a href="https://www.linkedin.com/in/montychandler" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:mchandler.contact@gmail.com">mchandler.contact@gmail.com</a></span></div>
   </footer>
 
   <script src="assets/app.js"></script>

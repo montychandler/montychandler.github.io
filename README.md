@@ -40,6 +40,16 @@ Optionally add a `valuation` block (see the WALLIX entry in `projects.json`) to 
 
 You can edit `projects.json` straight on github.com with the pencil icon, so you never need to install anything.
 
+## On-site previews (slide viewer and model viewer)
+
+Each project page shows the presentation as a swipeable slide show and the Excel model as a sheet-by-sheet viewer (tap a cell to see its formula), with download buttons underneath. These previews are generated files: after adding or changing a project's deck or model, run
+
+```
+python3 tools/build_previews.py <project-id>
+```
+
+It needs LibreOffice, poppler (`pdftoppm`), Pillow, beautifulsoup4 and openpyxl. It makes a PDF from the .pptx if there isn't one already (drop in your own PDF export to use that instead), renders the slides to `projects/<id>/slides/`, converts the model to `projects/<id>/model.json`, and writes `projects/<id>/preview.json`. Point `presentation` in `projects.json` at the PDF.
+
 ## Preview locally
 
 ```

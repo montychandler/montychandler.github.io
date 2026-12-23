@@ -26,7 +26,7 @@
       "note": "Share price as at 14/12/2026."
     },
     "methods": ["DCF", "Trading comps", "Precedent transactions"],
-    "presentation": "projects/wallix/Wallix - Independent Illustrative Valuation.pptx",
+    "presentation": "projects/wallix/Wallix - Independent Illustrative Valuation.pdf",
     "model": "projects/wallix/Wallix - Illustrative Financial Model.xlsx"
   }
 ]
