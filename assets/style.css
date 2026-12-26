@@ -207,3 +207,14 @@ body.no-scroll { overflow: hidden; }
 @media (max-width: 900px) { .mobile-only { display: block; } .slide img { cursor: zoom-in; } }
 .slide-viewer.is-full .slide img { cursor: default; }
 .slide-viewer.is-full .slide img { background: transparent; }
+
+/* About me inside the navy hero */
+.hero-about { max-width: 720px; margin-top: 36px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, .14); }
+.hero-about h2 { margin: 0 0 14px; font-size: 1.5rem; color: #fff; }
+.hero-about p { margin: 0 0 12px; color: #cdd6e3; font-size: 1.02rem; max-width: none; }
+.hero-about .eyebrow { color: var(--accent-light) !important; }
+.hero-about .about-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 8px; }
+.hero:has(.hero-about) { padding-bottom: 96px; }
+.btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .45); color: #fff; }
+.btn-ghost:hover { border-color: var(--accent-light); color: var(--accent-light); filter: none; }
+#portfolio .disclaimer { margin: -24px 0 40px; font-size: .85rem; color: var(--muted); }
