@@ -218,3 +218,7 @@ body.no-scroll { overflow: hidden; }
 .btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .45); color: #fff; }
 .btn-ghost:hover { border-color: var(--accent-light); color: var(--accent-light); filter: none; }
 #portfolio .disclaimer { margin: -24px 0 40px; font-size: .85rem; color: var(--muted); }
+.hero-about .click-hint { margin: 26px 0 0; font-size: .95rem; color: var(--accent-light); font-weight: 600; }
+.click-hint span { display: inline-block; margin-right: 4px; animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .click-hint span { animation: none; } }
