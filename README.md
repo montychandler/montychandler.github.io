@@ -63,3 +63,7 @@ Then open http://localhost:8000. (Opening `index.html` directly from disk won't 
 In the repository on GitHub, go to Settings > Pages, set Source to "Deploy from a branch", pick `main` and `/ (root)`, and save. The site appears at `https://<your-username>.github.io/<repo-name>/`.
 
 GitHub Pages is free on public repositories. A private repository needs a paid GitHub plan for Pages.
+
+## Browser caching
+
+`index.html` and `project.html` load `assets/style.css?v=…` and `assets/app.js?v=…`. When you change either file, bump the `v=` value in both pages so visitors' browsers fetch the new version instead of a cached old one.
