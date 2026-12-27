@@ -222,3 +222,15 @@ body.no-scroll { overflow: hidden; }
 .click-hint span { display: inline-block; margin-right: 4px; animation: nudge 1.6s ease-in-out infinite; }
 @keyframes nudge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(3px); } }
 @media (prefers-reduced-motion: reduce) { .click-hint span { animation: none; } }
+
+/* Collapsible About me */
+details.hero-about { padding-top: 24px; margin-top: 32px; }
+.hero-about summary { display: inline-flex; align-items: center; gap: 12px; cursor: pointer; list-style: none; padding: 10px 18px 10px 20px; border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; transition: border-color .15s ease, background .15s ease; }
+.hero-about summary::-webkit-details-marker { display: none; }
+.hero-about summary:hover, .hero-about summary:focus-visible { border-color: var(--accent-light); background: rgba(34, 199, 154, .08); }
+.hero-about summary h2 { margin: 0; font-size: 1.15rem; }
+.hero-about .chev { display: inline-flex; width: 22px; height: 22px; color: var(--accent-light); transition: transform .2s ease; }
+.hero-about .chev svg { width: 100%; height: 100%; }
+.hero-about[open] .chev { transform: rotate(180deg); }
+.hero-about .about-body { margin-top: 20px; }
+.hero .click-hint { margin: 26px 0 0; font-size: .95rem; color: var(--accent-light); font-weight: 600; max-width: 720px; }
